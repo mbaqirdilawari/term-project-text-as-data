@@ -1,0 +1,9 @@
+.venv/
+texts/
+excluded_files/
+data/
+models/
+geneva-bert/
+__pycache__/
+.DS_Store
+location_train_data.json

@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+matplotlib
+spacy
+torch
+transformers
